@@ -1,0 +1,51 @@
+{
+  "dataset": "Titanic (Kaggle)",
+  "trained_at": "2026-11-29 21:18:59",
+  "train_shape": [
+    891,
+    19
+  ],
+  "test_shape": [
+    418,
+    11
+  ],
+  "feature_cols": [
+    "Pclass",
+    "Sex_Encoded",
+    "Age",
+    "SibSp",
+    "Parch",
+    "Fare",
+    "Family_Size",
+    "Is_Alone",
+    "Has_Cabin",
+    "Embarked_Q",
+    "Embarked_S"
+  ],
+  "models": {
+    "logistic_regression": {
+      "accuracy": 0.8100558659217877,
+      "precision": 0.7777777777777778,
+      "recall": 0.7101449275362319,
+      "f1": 0.7424242424242424,
+      "roc_auc": 0.8433465085638998,
+      "training_time_sec": 0.006240499998966698
+    },
+    "decision_tree": {
+      "accuracy": 0.776536312849162,
+      "precision": 0.6986301369863014,
+      "recall": 0.7391304347826086,
+      "f1": 0.7183098591549296,
+      "roc_auc": 0.816205533596838,
+      "training_time_sec": 0.00345509999897331
+    },
+    "random_forest": {
+      "accuracy": 0.7821229050279329,
+      "precision": 0.75,
+      "recall": 0.6521739130434783,
+      "f1": 0.6976744186046512,
+      "roc_auc": 0.8370223978919632,
+      "training_time_sec": 0.5034218000000692
+    }
+  }
+}
