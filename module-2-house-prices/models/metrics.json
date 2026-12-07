@@ -1,0 +1,60 @@
+{
+  "dataset": "House Prices — Advanced Regression Techniques (Kaggle)",
+  "trained_at": "2026-12-07 16:39:21",
+  "n_train": 1166,
+  "n_test": 292,
+  "n_features": 233,
+  "target": "log1p(SalePrice)",
+  "best_model": "Lasso",
+  "models": {
+    "linear_regression": {
+      "rmse_log": 0.12747286134910787,
+      "mae_log": 0.08810327274724279,
+      "r2_log": 0.9036084321418416,
+      "rmse_real": 21351.474414288987,
+      "mae_real": 14950.972006198286,
+      "train_time_sec": 0.04004929999973683
+    },
+    "ridge": {
+      "rmse_log": 0.12102995233667563,
+      "mae_log": 0.08570886774942517,
+      "r2_log": 0.9131060979514616,
+      "rmse_real": 21206.109513793064,
+      "mae_real": 14800.470606086674,
+      "alpha": 100.0,
+      "train_time_sec": 3.205800600000657
+    },
+    "lasso": {
+      "rmse_log": 0.1130316937950218,
+      "mae_log": 0.07962403546596768,
+      "r2_log": 0.9242113717141442,
+      "rmse_real": 19052.940752612645,
+      "mae_real": 13534.699204177949,
+      "alpha": 0.003,
+      "train_time_sec": 1.1177449000006163,
+      "n_features_selected": 96,
+      "n_features_dropped": 137
+    },
+    "elasticnet": {
+      "rmse_log": 0.11697295160464642,
+      "mae_log": 0.08257357123569767,
+      "r2_log": 0.9188339384742252,
+      "rmse_real": 20061.774606502855,
+      "mae_real": 14137.510552954234,
+      "alpha": 0.001,
+      "l1_ratio": 0.5,
+      "train_time_sec": 0.08476110000083281
+    },
+    "xgboost": {
+      "rmse_log": 0.1178872457421201,
+      "mae_log": 0.08048772979178266,
+      "r2_log": 0.9175601452568506,
+      "rmse_real": 18988.75976900362,
+      "mae_real": 13746.708583047937,
+      "train_time_sec": 3.4029241999996884
+    }
+  },
+  "r2_no_log": 0.8882863135620245,
+  "residual_mean": 971.0179788686539,
+  "residual_std": 19060.84751444223
+}
